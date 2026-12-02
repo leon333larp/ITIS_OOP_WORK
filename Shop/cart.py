@@ -24,7 +24,7 @@ class Cart:
             total += item.price
         if total == 0:
             return f'Добавьте товары в корзину'
-        return f'Итоговая сумма: {total:,.2f}'
+        return total
 
     def clear(self):
         self.items = []
